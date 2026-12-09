@@ -16,8 +16,6 @@ uv run python abliterate.py doctor
 
 Press Enter to run each step. Press `q` to stop. On a first run this performs the computation. On later runs it explicitly labels saved results **CACHED RESULT**. You can stop between steps and resume with `run --step N`.
 
-The repository remains private during production. The clone command will require access until release.
-
 ## Requirements
 
 - Python 3.11 or 3.12 (uv can install it), internet for the first download, and several GB of free disk space. Allow 12 GB for model copies, exports, and caches.
