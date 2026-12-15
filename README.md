@@ -2,6 +2,8 @@
 
 A terminal-first walkthrough of a refusal-direction weight edit on **Qwen2.5-0.5B-Instruct**. Each step explains what it measures, saves its result, and can be run separately. Built for The Dr. J Show by Dr. Josh C. Simmons.
 
+[![Watch the walkthrough on YouTube](https://img.youtube.com/vi/eT9G5cO-nY8/maxresdefault.jpg)](https://youtu.be/eT9G5cO-nY8)
+
 ## Start
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then:
